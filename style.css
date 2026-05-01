@@ -1,0 +1,195 @@
+.container1 {
+    position: relative;
+
+}
+span h2{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position:absolute;
+    top: 350px;
+    left:650px;
+    display:inline-block;
+}
+span +h2 {
+    color:white;
+    padding:10px;
+    position:absolute;
+    top:350px;
+    right: 670px;;
+}
+.container {
+    width:100%;
+    height: 800px;
+    
+}
+.child {
+    width: 100%;
+    height: 300px;
+    
+    
+    
+    
+}
+.subchild1 {
+    width: 370px;
+    height: 370px;
+    
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display: inline-block;
+    
+    
+}
+img{
+    width: 100%;
+    height: 100%;
+    
+}
+.subchild1 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+    
+    
+    
+
+
+    
+}
+.subchild2 {
+    width: 370px;
+    height: 370px;
+    
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display:inline-block;
+    
+}
+.subchild2 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+    
+}
+.subchild3 {
+    width: 370px;
+    height: 370px;
+    
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display:inline-block;
+    
+}
+.subchild3 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+    
+}
+.subchild4 {
+    width: 370px;
+    height: 370px;
+    
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display:inline-block;
+    
+}
+.subchild4 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+    
+}
+.child2 {
+    width: 100%;
+    height: 300px;
+
+}
+.subchild5 {
+    width: 370px;
+    height: 370px;
+    
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display: inline-block;
+    
+    
+}
+.subchild5 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+}
+.subchild6 {
+    width: 370px;
+    height: 370px;
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display: inline-block;
+   
+   }
+.subchild6 h3{
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px; 
+}
+.subchild7 {
+    width: 370px;
+    height: 370px;
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display: inline-block;
+   
+   }
+   .subchild7 h3 {
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+   }
+   .subchild8 {
+    width: 370px;
+    height: 370px;
+    border:1px solid green;
+    margin: 0px;
+    position: relative;
+    display: inline-block;
+   
+   }
+   .subchild8 h3 {
+    background-color: black;
+    color:white;
+    padding:10px;
+    position: absolute;
+    top:0px;
+    margin:0px;
+   }
